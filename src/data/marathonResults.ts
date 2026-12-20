@@ -227,4 +227,21 @@ export const marathonResults: MarathonResult[] = [
       },
     ],
   },
+  {
+    name: "Taipei Marathon",
+    date: createISODate("2026-12-20"),
+    type: "full",
+    finishTime: createDuration("02:59:22"),
+    location: locations.taipei,
+    weather: {
+      feelsLike: 13,
+      condition: "Rainy",
+    },
+    specialMarks: [
+      {
+        type: "PB",
+        description: "Sub-3 achieved!",
+      },
+    ],
+  },
 ];
